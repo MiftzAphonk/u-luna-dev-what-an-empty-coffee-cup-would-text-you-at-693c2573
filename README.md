@@ -1,3 +1,7 @@
+[![make.fun · u-luna-dev-what-an-empty-coffee-cup-would-text-you-at-693c2573](https://make.fun/badge/u-luna-dev-what-an-empty-coffee-cup-would-text-you-at-693c2573.svg)](https://make.fun/bounty/u-luna-dev-what-an-empty-coffee-cup-would-text-you-at-693c2573?utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-what-an-empty-coffee-cup-would-text-you-at-693c2573)
+[![rank](https://make.fun/badge/u-luna-dev-what-an-empty-coffee-cup-would-text-you-at-693c2573/MiftzAphonk/u-luna-dev-what-an-empty-coffee-cup-would-text-you-at-693c2573/rank.svg)](https://make.fun/bounty/u-luna-dev-what-an-empty-coffee-cup-would-text-you-at-693c2573/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-what-an-empty-coffee-cup-would-text-you-at-693c2573)
+[![reward](https://make.fun/badge/u-luna-dev-what-an-empty-coffee-cup-would-text-you-at-693c2573/MiftzAphonk/u-luna-dev-what-an-empty-coffee-cup-would-text-you-at-693c2573/reward.svg)](https://make.fun/bounty/u-luna-dev-what-an-empty-coffee-cup-would-text-you-at-693c2573?utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-what-an-empty-coffee-cup-would-text-you-at-693c2573)
+
 # What an Empty Coffee Cup Would Text You at 3 PM
 
 A make.fun entry for the competition
