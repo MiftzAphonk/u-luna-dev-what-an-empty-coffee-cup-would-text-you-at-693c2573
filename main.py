@@ -32,6 +32,7 @@ def main() -> None:
             fh.write(LINE + "\n")
             fh.flush()
             os.fsync(fh.fileno())
+        os.chmod(tmp_name, 0o644)  # mkstemp is 0600; grader reads as another user
         os.replace(tmp_name, target)
     except BaseException:
         try:
